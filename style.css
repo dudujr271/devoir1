@@ -1,0 +1,176 @@
+.p{
+    display: flex;`
+    gap: 40px;
+}
+.nav {
+    margin-left: 53%;
+    display: flex;
+    gap: 30px;
+    margin-top:1%;
+    
+}
+.nav a{
+    color: black;
+    text-decoration: none;
+}
+.h{
+    margin-left: 2%;
+    display: flex;
+}
+.h h2 {
+    background-color: red;
+    color: white;
+    border-radius: 30px;
+    padding: 3px;
+}
+button{
+    background-color: red;
+    color: white;
+    padding: 10px;
+    border: 1px;
+    border-radius: 5px;
+    width: 10%;
+}
+.button1{
+    background: white;
+    color: red;
+    padding: 10px;
+    border: 1px solid red;
+    border-radius: 5px;
+    margin-left: 1%;
+    width: 7%;
+}
+fieldset{
+    width: 20%; 
+    border-color: red;
+    
+}
+.as{
+    text-decoration: none;
+    color: red;
+}
+.fild{
+    margin-left: 2%;
+    display: flex;
+    gap: 90px;
+    margin-top: 6%;
+}
+.sh1{
+    text-align: center;
+}
+.A1{
+    display: flex;
+    margin-top: 10%;
+    gap: 90px;
+}
+hr {
+    width: 100%;
+    padding: 1px;
+    background: red;
+}
+.tp{
+    display: flex;
+    gap: 90px;
+}
+span {
+    margin-left: 50%;
+       background-color: blue;
+       color: white;
+       border-radius: 5px;
+       padding: 10px;
+       width: 12%;
+       margin-top: 10%;
+       
+
+}   
+.p2{
+    margin-left: 63%;
+    margin-top: -32%;
+}
+.p1{
+    
+    margin-left: 4%;
+    margin-top: 20%;
+ 
+}
+ol h4 p {
+    font-family: 'Courier New', Courier, monospace;
+}
+.ha{
+    text-align: center;
+    font-size: 40px;
+   
+
+    
+}
+.ht{
+    font-size: 30px;
+    text-align: center;
+}
+.cont{
+    display: flex;
+    gap: 110px;
+    margin-top: 3%;
+}
+
+.h5c {
+    margin-left: 40%;
+    font-size: 20px;
+    font-family: 'Courier New', Courier, monospace;
+}
+.ti1{
+    border: 1px;
+    border-radius: 15px;
+}
+input{
+    width: 60%;
+}
+.icone  a {
+    text-decoration: none;
+    margin: 10px;
+    font-size: 30px;
+}
+
+.fa-instagram { color:  black; 
+}
+.fa-whatsapp { color:  black;
+ }
+.fa-facebook { color: black; 
+}
+.fa-twitter { color: #000000; 
+}
+.fa-youtube { color:  black; 
+}
+.fa-envelope { color: black; 
+}
+
+a:hover {
+    opacity: 0.7;
+}
+.but{
+    width: 50%;
+}
+.icone{
+    margin-top: 3%;
+    margin-left: 18%;
+    display: flex;
+    gap: 15px;
+    
+}
+header{
+    position: fixed;
+    margin-top: -20%;
+    padding: 15px;
+    background: #EDEDED;
+    width: 100%;
+}
+.hf{
+    margin-left: 2%;
+    display: flex;
+}
+.hf h2 {
+    background-color: red;
+    color: white;
+    border-radius: 20px;
+    padding: 2px;
+}
